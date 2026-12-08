@@ -1,0 +1,6 @@
+*.csv
+.env
+.env.*
+exclude.txt
+*private-review*
+__pycache__/
